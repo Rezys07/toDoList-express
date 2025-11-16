@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/assets/css/delete.css">
+</head>
+<body>
+    <header>
+        <h1>
+            área de delete
+        </h1>
+
+    </header>
+
+    <main>
+        <form action="/delete/<%= id %>" method="post">
+            <p>
+                gostaria de deletar o conteúdo selecionado? 
+            </p>
+    
+            <input type="submit" value="clique aqui">
+            
+        </form>
+    </main>
+</body>
+</html>
